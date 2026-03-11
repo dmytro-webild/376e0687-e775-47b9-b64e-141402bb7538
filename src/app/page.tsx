@@ -180,7 +180,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           ariaLabel="Interactive security tools"
           className="py-16 md:py-24"
-          cardClassName="h-auto p-8 md:p-10 rounded-soft"
+          cardClassName="h-auto p-8 md:p-10 rounded-soft transition-all duration-300 hover:scale-105 hover:shadow-2xl"
           badgeClassName="text-lg md:text-xl font-semibold"
           priceClassName="text-3xl md:text-4xl font-bold text-primary-cta mt-4"
           subtitleClassName="text-2xl md:text-3xl font-semibold text-foreground mt-4"
@@ -283,19 +283,29 @@ export default function LandingPage() {
           sideDescription="Follow these simple steps to check and improve your privacy settings across all your devices and accounts."
           faqs={[
             {
-              id: "1",              title: "Browser Privacy Settings",              content: "<strong>Step 1: Clear Your History</strong> - Browsers remember every site you visit. Go to Settings → Privacy → Clear Browsing Data. Select 'All time' and check all boxes. Click Clear.\n<br><br><strong>Step 2: Turn On Privacy Mode</strong> - Use Private Browsing (Chrome), InPrivate (Edge), or Private Window (Firefox) for sensitive tasks like banking.\n<br><br><strong>Step 3: Check Cookies</strong> - Most browsers: Settings → Privacy → Cookies. Block third-party cookies to limit tracking."
+              id: "1",              title: "Browser Privacy Settings",              content: "<strong>Step 1: Clear Your History</strong> - Browsers remember every site you visit. Go to Settings → Privacy → Clear Browsing Data. Select 'All time' and check all boxes. Click Clear.
+<br><br><strong>Step 2: Turn On Privacy Mode</strong> - Use Private Browsing (Chrome), InPrivate (Edge), or Private Window (Firefox) for sensitive tasks like banking.
+<br><br><strong>Step 3: Check Cookies</strong> - Most browsers: Settings → Privacy → Cookies. Block third-party cookies to limit tracking."
             },
             {
-              id: "2",              title: "Smartphone App Permissions",              content: "<strong>Step 1: Review What Apps Can Access</strong> - iPhone: Settings → Privacy → Location Services. Android: Settings → Apps → Permissions.\n<br><br><strong>Step 2: Disable Unnecessary Access</strong> - Does your calculator really need your location? Does a game need your contacts? Turn these off!\n<br><br><strong>Step 3: Check Microphone & Camera</strong> - Only messaging apps and video apps need these. Disable for all others."
+              id: "2",              title: "Smartphone App Permissions",              content: "<strong>Step 1: Review What Apps Can Access</strong> - iPhone: Settings → Privacy → Location Services. Android: Settings → Apps → Permissions.
+<br><br><strong>Step 2: Disable Unnecessary Access</strong> - Does your calculator really need your location? Does a game need your contacts? Turn these off!
+<br><br><strong>Step 3: Check Microphone & Camera</strong> - Only messaging apps and video apps need these. Disable for all others."
             },
             {
-              id: "3",              title: "Social Media Privacy Controls",              content: "<strong>Facebook Privacy Check:</strong> Settings → Privacy → Who can see your posts? Choose 'Friends Only'. Who can look you up? Choose 'Friends Only'. Who can message you? Choose 'Friends Only'.\n<br><br><strong>Gmail/Google Privacy:</strong> Visit myaccount.google.com → Data & Privacy → Review activity and sign-out options.\n<br><br><strong>Apple ID Privacy:</strong> Settings → [Your Name] → iCloud → Disable data you don't want shared."
+              id: "3",              title: "Social Media Privacy Controls",              content: "<strong>Facebook Privacy Check:</strong> Settings → Privacy → Who can see your posts? Choose 'Friends Only'. Who can look you up? Choose 'Friends Only'. Who can message you? Choose 'Friends Only'.
+<br><br><strong>Gmail/Google Privacy:</strong> Visit myaccount.google.com → Data & Privacy → Review activity and sign-out options.
+<br><br><strong>Apple ID Privacy:</strong> Settings → [Your Name] → iCloud → Disable data you don't want shared."
             },
             {
-              id: "4",              title: "Email Security Check",              content: "<strong>Gmail Account Recovery:</strong> Go to myaccount.google.com. Add a recovery phone number and backup email. This helps if you get locked out.\n<br><br><strong>Unsubscribe from Spam:</strong> Click the Unsubscribe link at the bottom of emails (for legitimate companies). For obvious spam, use the Spam button.\n<br><br><strong>Check Recent Activity:</strong> Gmail shows where you've signed in. Sign out of unrecognized locations."
+              id: "4",              title: "Email Security Check",              content: "<strong>Gmail Account Recovery:</strong> Go to myaccount.google.com. Add a recovery phone number and backup email. This helps if you get locked out.
+<br><br><strong>Unsubscribe from Spam:</strong> Click the Unsubscribe link at the bottom of emails (for legitimate companies). For obvious spam, use the Spam button.
+<br><br><strong>Check Recent Activity:</strong> Gmail shows where you've signed in. Sign out of unrecognized locations."
             },
             {
-              id: "5",              title: "Two-Factor Authentication",              content: "<strong>What It Is:</strong> Two-factor authentication requires two forms of ID: your password AND a code from your phone or authenticator app.\n<br><br><strong>Where to Enable It:</strong> Most important: Email, Banking, Social Media. Go to Security Settings and look for 'Two-Factor Authentication' or '2FA'.\n<br><br><strong>Save Your Backup Codes:</strong> Write them down and store in a safe place. These unlock your account if you lose your phone."
+              id: "5",              title: "Two-Factor Authentication",              content: "<strong>What It Is:</strong> Two-factor authentication requires two forms of ID: your password AND a code from your phone or authenticator app.
+<br><br><strong>Where to Enable It:</strong> Most important: Email, Banking, Social Media. Go to Security Settings and look for 'Two-Factor Authentication' or '2FA'.
+<br><br><strong>Save Your Backup Codes:</strong> Write them down and store in a safe place. These unlock your account if you lose your phone."
             }
           ]}
           faqsAnimation="slide-up"
